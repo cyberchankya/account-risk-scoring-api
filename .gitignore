@@ -1,0 +1,11 @@
+ai-lab/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+template*.docx
+result*.docx
+easy_notes.html
+.env
